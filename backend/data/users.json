@@ -1,0 +1,17 @@
+{
+  "admin": {
+    "username": "admin",
+    "password_hash": "033cedcc75f4b5a7e2d29d4bbfbaf58608295f101c6e11e6de0f37b597e2f683",
+    "role": "Admin"
+  },
+  "user": {
+    "username": "user",
+    "password_hash": "3b66a3128e3bff0e43685dff49934f5d91a16438aee7a2ae4d4d3d887245ceea",
+    "role": "User"
+  },
+  "aditya": {
+    "username": "aditya",
+    "password_hash": "9a8f319a006dffdecec794ffd8eb6982a80cadf04ea6007ead4882d1f6e49781",
+    "role": "User"
+  }
+}
